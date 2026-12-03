@@ -17,3 +17,5 @@ $ cd EZP-ROOT
 $ php bin/php/ezcache.php --clear-tag=ini
 $ php bin/php/ezpgenerateautoloads.php
 ```
+
+**Official status:** Officially Approved for Exponential 6.
